@@ -1,0 +1,41 @@
+.carta{
+  position: relative;
+  max-width: 150px;
+}
+
+.carta img{
+  width: 150px;
+  display: block;
+  border: 4px solid var(--poppy);
+  border-radius: 6px;
+  height: 200px;
+  object-fit: contain;
+}
+
+.carta .delante{
+  transform: rotateY(90deg);
+  position: absolute;
+  border-radius: 10px;
+  background-color: white;
+}
+
+.volteada .delante{
+  transform: rotateY(0deg);
+}
+
+.carta .detras{
+  transition: all ease-in 0.2s;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.volteada .detras{
+  transform: rotateY(90deg);
+  transition-delay: 0;
+}
+
+.detras:hover{
+  transform: scale(1.05);
+  transition: ease-in-out 0.5s;
+  box-shadow: 0 0 5px 5px rgba(255, 255, 255, 0.2);
+}

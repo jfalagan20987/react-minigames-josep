@@ -1,0 +1,98 @@
+:root {
+  line-height: 1.5;
+
+  color: var(--anti-flash-white);
+  background-color: var(--onyx);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /*COLORS*/
+  --poppy: #DF2935;
+  --anti-flash-white: #EFF1F3;
+  --onyx: #303633;
+  --salmon-pink: #ED969C;
+  --french-gray: #BDC5D9;
+}
+
+@font-face {
+  font-family: Alexandria;
+  src: url("./assets/fonts/Alexandria/Alexandria-VariableFont_wght.ttf");
+}
+
+@font-face {
+  font-family: Roboto;
+  src: url("./assets/fonts/Roboto/Roboto-VariableFont_wdth_wght.ttf");
+}
+
+h1, h2, h3, h4, button {
+  font-family: Alexandria;
+}
+
+p, a, span{
+  font-family: Roboto;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+.newGame {
+  position: relative;
+  overflow: hidden;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: var(--poppy);
+  color: var(--anti-flash-white);
+  transition: color 0.3s ease;
+}
+
+.newGame::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--french-gray);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.3s ease;
+  z-index: 0;
+}
+
+.newGame span {
+  position: relative;
+  z-index: 1;
+  font-family: Alexandria;
+}
+
+.newGame:hover::before {
+  transform: scaleX(1);
+}
+
+.newGame:hover {
+  color: var(--onyx);
+}
+
